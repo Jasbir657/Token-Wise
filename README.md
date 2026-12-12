@@ -31,7 +31,7 @@ Currently under development.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git remote add origin https://github.com/Jasbir657/Token-Wise.git
 ```
 
 Install dependencies:
